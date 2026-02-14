@@ -1,0 +1,35 @@
+* {
+  text-align: center;
+}
+
+.main {
+  height: 500px;
+  width: 500px;
+  display: inline-grid;
+  grid-template-columns: auto auto;
+  gap: 30px;
+}
+
+.org {
+  background-color: orange;
+  color: aqua;
+}
+
+.purple {
+  background-color: blueviolet;
+}
+.green {
+  background-color: chartreuse;
+}
+.red {
+  background-color: red;
+}
+
+.btn {
+  border: 5px solid black;
+  border-radius: 20%;
+}
+
+.flash {
+  background-color: white;
+}
